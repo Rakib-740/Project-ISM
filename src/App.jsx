@@ -1,12 +1,9 @@
 import React from 'react';
-import { DeedPreview } from './components/deed';
+import { RouterProvider } from 'react-router-dom';
+import router from './routes';
 
 function App() {
-  return (
-    <div className="min-h-screen bg-gray-100 py-8">
-      <DeedPreview />
-    </div>
-  );
+  return <RouterProvider router={router} />;
 }
 
 export default App;
