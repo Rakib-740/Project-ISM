@@ -1,0 +1,62 @@
+body {
+  font-family: 'SolaimanLipi', 'Hind Siliguri', sans-serif;
+  line-height: 1.4;
+  color: #000;
+  background-color: #f3f4f6;
+  margin: 0;
+  padding: 0;
+}
+
+.page-container {
+  width: 210mm; /* A4 Width */
+  min-height: 297mm; /* A4 Height */
+  margin: 20px auto;
+  padding: 0;
+  background-image: url('/images/deed-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.content-area {
+  padding-top: 250px; /* Increased to clear the navy blue line */
+  padding-left: 55px;
+  padding-right: 55px;
+  padding-bottom: 100px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.bold-text {
+  font-weight: 700;
+}
+
+.list-item {
+  margin-bottom: 8px;
+  text-align: justify;
+}
+
+.sub-list {
+  padding-left: 20px;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-title {
+  font-weight: 800;
+  font-size: 1.05rem;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
