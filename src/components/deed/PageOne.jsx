@@ -30,7 +30,7 @@ function PageOne() {
             <p>ঠিকানা: ৩৬১, কাশিনাথপুর, হালিশানগর — ৩৫০২, কুমিল্লা আদর্শ সদর, কুমিল্লা।</p>
           </div>
         </div>
-        {/* END: Section 1 */}
+        {/* END: Section 1  */}
         
         {/* BEGIN: Section 2 - Sahib-Al-Maal */}
         <div className="mb-4">
